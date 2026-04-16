@@ -1,0 +1,4 @@
+url = https://htfvsfnrkrqvuwexkbcr.supabase.co
+
+anon_key = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh0ZnZzZm5ya3JxdnV3ZXhrYmNyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzA4Nzg4MTAsImV4cCI6MjA4NjQ1NDgxMH0.4PVnq-v7VjLJwmiX1e8QL9805NfAtPXLqsKpTy7254E
+
