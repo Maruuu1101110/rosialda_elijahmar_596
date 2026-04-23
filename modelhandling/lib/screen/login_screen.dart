@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:modelhandling/screen/dashboard_screen.dart';
+import 'package:modelhandling/screen/chat_screen.dart';
 import 'package:modelhandling/screen/signup_screen.dart';
 
 import '../controller/auth_controller.dart';
@@ -39,8 +39,7 @@ class _LoginPageState extends State<LoginPage> {
         Navigator.pushReplacement(
           context,
           MaterialPageRoute(
-            builder: (context) =>
-                DashboardPage(username: usernameController.text),
+            builder: (context) => ChatPage(username: usernameController.text),
           ),
         );
       } else {
